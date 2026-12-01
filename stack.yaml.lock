@@ -13,7 +13,7 @@ packages:
     hackage: yaml-marked-0.2.0.1
 snapshots:
 - completed:
-    sha256: 28449a09208357da94e1976558ede508780271a076375ce89b9fdfd463fabb69
-    size: 731899
-    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/68.yaml
-  original: lts-24.68
+    sha256: b7aa1febed3dc18d28698a6ed5882c558bdd31967062be36699b647bc6f669d3
+    size: 731900
+    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/69.yaml
+  original: lts-24.69
