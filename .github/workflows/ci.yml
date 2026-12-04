@@ -55,8 +55,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: cachix/install-nix-action@v32
-      - uses: DeterminateSystems/magic-nix-cache-action@v15
+      - uses: nix-community/cache-nix-action@v7
         with:
-          diagnostic-endpoint: ""
+          primary-key: nix-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('flake.nix', 'flake.lock', 'stack.yaml.lock') }}
+          restore-prefixes-first-match: nix-${{ runner.os }}-${{ runner.arch }}-
       - name: Check
         run: nix flake check --accept-flake-config --print-build-logs --keep-going
