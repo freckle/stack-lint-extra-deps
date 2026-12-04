@@ -55,5 +55,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: cachix/install-nix-action@v32
+      - uses: DeterminateSystems/magic-nix-cache-action@v15
+        with:
+          diagnostic-endpoint: ""
       - name: Check
         run: nix flake check --accept-flake-config --print-build-logs --keep-going
