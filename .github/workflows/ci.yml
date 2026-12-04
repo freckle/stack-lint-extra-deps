@@ -43,3 +43,17 @@ jobs:
         with:
           run: false
       - run: stack-lint-extra-deps --version
+
+  nix:
+    strategy:
+      matrix:
+        runner:
+          - ubuntu-latest
+          - macos-latest
+    runs-on: ${{ matrix.runner }}
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+      - uses: cachix/install-nix-action@v32
+      - name: Check
+        run: nix flake check --accept-flake-config --print-build-logs --keep-going
