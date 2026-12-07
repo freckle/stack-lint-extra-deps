@@ -107,9 +107,4 @@
         default = nixpkgsFor.${system}.stack-lint-extra-deps-stacklock.devShell;
       });
     };
-
-  nixConfig = {
-    extra-substituters = [ "https://freckle.cachix.org" ];
-    extra-trusted-public-keys = [ "freckle.cachix.org-1:WnI1pZdwLf2vnP9Fx7OGbVSREqqi4HM2OhNjYmZ7odo=" ];
-  };
 }
